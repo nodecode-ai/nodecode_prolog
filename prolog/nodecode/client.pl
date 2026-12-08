@@ -50,7 +50,7 @@ Messages, and OpenAI Responses.
 
 :- meta_predicate nodecode_chat_completion_stream(+, +, 1, +).
 
-nodecode_sdk_version('1.0.0').
+nodecode_sdk_version('1.0.1').
 nodecode_default_base_url('https://api.nodecode.ai/v1').
 nodecode_default_site_url('https://nodecode.ai').
 nodecode_default_model('nodecode-cyber-v1').

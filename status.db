@@ -1,3 +1,0 @@
-% Fact status file.  Managed by package manager.
-archive('/work/','file:///work/').
-automatic(false).

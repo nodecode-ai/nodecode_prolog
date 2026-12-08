@@ -1,3 +1,4 @@
 *.qlf
 .DS_Store
 *~
+status.db
